@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Light</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h1>Smart Light</h1>
+  <p>HTTP ESP32 PoC</p>
+
+  <div class="toggle">
+    <button id="onBtn" class="toggle-btn" onclick="turnOn()">ON</button>
+    <button id="offBtn" class="toggle-btn active" onclick="turnOff()">OFF</button>
+  </div>
+
+  <h3>Brightness: <span id="brightnessText">100</span>%</h3>
+  <input type="range" min="0" max="100" value="100" oninput="changeBrightness(this.value)">
+
+  <div class="status" id="statusBox">Waiting for status...</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
